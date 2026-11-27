@@ -1,0 +1,220 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8f0;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header span {
+    color: #ffe600;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe600;
+}
+
+.hero {
+    min-height: 450px;
+    background:
+    linear-gradient(90deg, #0009, #0002),
+    url("https://images.unsplash.com/photo-1521369909029-2afed882baee?w=1600")
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffe600;
+    color: #222;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+.btn:hover {
+    background: #ff512f;
+    color: white;
+}
+
+.heading {
+    text-align: center;
+    margin: 45px 0 25px;
+    font-size: 30px;
+    color: #dd2476;
+}
+
+.brand-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.brand-list a {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    padding: 22px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px #0002;
+}
+
+.brand-list a:hover {
+    transform: scale(1.08);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 7% 60px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #dd247655;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 18px 0 10px;
+}
+
+.card p {
+    color: #ff512f;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.card a {
+    display: inline-block;
+    background: #dd2476;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background: #ff512f;
+}
+
+.offer {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(120deg, #ff512f, #dd2476, #7b2ff7);
+    color: white;
+}
+
+.offer h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.offer p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 12px;
+}
+
+@media(max-width: 850px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
